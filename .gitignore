@@ -1,0 +1,41 @@
+# Private runtime configuration (contains credentials and fingerprints)
+config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+venv/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and runtime data
+logs/
+crawled_detail_logs/
+*.log
+
+# Output data directories
+data/
+images/
+creation_raw/
+comment_list_raw/
+subcomment_list_raw/
+author_info/
+
+# Plain data files (allow example/template files explicitly)
+*.txt
+*.json
+*.npz
+*.yaml
+*.yml
+
+# Keep these tracked
+!config.example.py
+!requirements.txt
+!README.md
